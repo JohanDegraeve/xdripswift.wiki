@@ -107,8 +107,7 @@ to pass back this information to a controlling class
 
 ### <a name="centralManagerDidUpdateState"></a><font color="purple">func</font> centralManagerDidUpdateState(state: <font color="purple">CBManagerState</font>)
 
-Called when bluetooth state changes, ie when user switches on or off bluetooth. This function also gets called immediately 
-after startup of the application.<br>
+Called when bluetooth state changes, ie when user switches on or off bluetooth. This function also gets called immediately  after startup of the application.<br>
 The transmitter class can use the protocol CGMTransmitterDelegate to pass back this information to a controlling class<br>
 It can be used by the controlling class to start scanning.
 
@@ -288,7 +287,7 @@ class CGMG4xDripTransmitter
 
 ## <a name="DexcomG5"></a>Dexcom G5
 
-Dexcom G5 is implemented:
+class CGMG5Transmitter
 
 * no backfilling
 * not yet tested with transmitter on sensor
@@ -306,7 +305,7 @@ It will ease the initial connect
   * cgmTransmitterDidDisconnect : To give info to the user that the transmitter has disconnected, if needed to give that info.
 
   * deviceDidUpdateBluetoothState : Gives the status of Bluetooth (on/off ..)<br>
-Specifically useful if first scan still needs to occur. May not be useful at all.
+Specifically useful if first scan still needs to occur. May not be useful at all for instance transmitter class CGMG5Transmitter will start scanning by itself, there's no need for the controller to call startScanning, but it's allowed.
 
   * newSensorDetected : Typically for MiaoMiao, can be used to automatically start the sensor, no need to ask the user to do this.
 
