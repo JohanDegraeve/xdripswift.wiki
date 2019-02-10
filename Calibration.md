@@ -17,7 +17,7 @@ The variables are typical sensor type depenent :<br>
 
 
 <b>extension CalibratorProtocol</b><br>
-The functions in the protocol are implemented in the extension CalibratorProtocol:<br>
+Following functions in protocol CalibratorProtocol are implemented in the extension CalibratorProtocol:<br>
 
 * initialCalibration<br>
 * createNewBgReading<br>
