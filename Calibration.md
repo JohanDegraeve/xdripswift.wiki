@@ -1,7 +1,9 @@
 - [Summary](#summary)
 - [protocol CalibratorProtocol](#protocolcalibratorprotocol)
 - [extension CalibratorProtocol](#extensioncalibratorprotocol)
-- [extension CalibratorProtocol](#extensioncalibratorprotocol)
+- [Available CalibratorProtocol](#availablecalibratorprotocol)
+	- [Dexcom](#Dexcom)
+	- [Libre 1](#Libre1)
 
 # <a name="summary"></a>Summary
 
@@ -30,4 +32,12 @@ Following functions in protocol CalibratorProtocol are implemented in the extens
 * createNewBgReading<br>
 * createNewCalibration<br>
 
+# <a name="availablecalibratorprotocol"></a>Available CalibratorProtocol
 
+## <a name="Dexcom"></a>Dexcom
+
+class DexcomCalibrator
+
+## <a name="Libre1"></a>Libre1
+
+class Libre1Calibrator
