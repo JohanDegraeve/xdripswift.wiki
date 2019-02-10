@@ -1,6 +1,7 @@
 - [Summary](#summary)
 - [protocol CalibratorProtocol](#protocolcalibratorprotocol)
-- [extension CalibratorProtoco](#extensioncalibratorprotocol)
+- [extension CalibratorProtocol](#extensioncalibratorprotocol)
+- [extension CalibratorProtocol](#extensioncalibratorprotocol)
 
 # <a name="summary"></a>Summary
 
