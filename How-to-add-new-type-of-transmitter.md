@@ -2,6 +2,7 @@
 
 - [Summary](#summary)
 - [Steps for adding new transmitter types](#newtransmitters)
+	- [update CGMTransmitter.swift](#updatecgmtransmitterswift)
 	- [conform to protocol BluetoothTransmitterDelegate](#protocolbluetoothtransmitterdelegate)
 		- [centralManagerDidConnect](#centralManagerdidconnect)
 		- [centralManagerDidFailToConnect](#centralmanagerdidfailtoconnect)
@@ -10,7 +11,6 @@
 		- [peripheralDidUpdateNotificationStateFor](#peripheraldidupdatenotificationstatefor)
 		- [peripheralDidUpdateValueFor](#peripheraldidupatevaluefor)
 	- [conform to protocol CGMTransmitter](#protocolCGMTransmitter)
-		- [canDetectNewSensor](#canDetectNewSensor)
 		- [address](#address)
 		- [name](#name)
 		- [startScanning](#startScanning)
@@ -80,10 +80,23 @@ Every new type of bluetoothtransmitter needs to
 
 * extend BluetoothTransmitter
 * conform to the protocol BluetoothTransmitterDelegate.
+* update CGMTransmitter.swift
 
 If it's a CGM transmitter (it could also be a bloodglucose meter that transmits data over bluetooth)
 
 * conform to the protocol CGMTransmitter
+
+## <a name="updatecgmtransmitterswift"></a>update CGMTransmitter.swift
+
+The file is xdrip/Transmitter/CGMBluetoothTransmitter/CGMTransmitter.swift
+
+This file has an enum CGMTransmitterType with a case per type.
+
+Add a new case for the new Transmittertype.
+
+The enum is of type String, the type of transmitter needs to be in the string value. This value will be used on the UI, eg for selecting the type of transmitter.
+
+You also need to update the function needsTransmitterId and canDetectNewSensor
 
 ## <a name="protocolbluetoothtransmitterdelegate"></a>conform to protocol BluetoothTransmitterDelegate
 
@@ -123,11 +136,6 @@ For other types of transmitters there may be nothing to do.<br>
 This will be the most important function, because it contains the data that needs to be processed by the specific transmitter class.
 
 ## <a name="protocolCGMTransmitter"></a>conform to protocol CGMTransmitter
-
-### <a name="canDetectNewSensorprotocol"></a>canDetectNewSensor
-
-can the cgm transmitter detect that a new sensor is placed ? Will return true only for Libre type of transmitters, eg MiaoMiao<br>
-If it returns true the the transmitter should also use newSensorDetected
 
 ### <a name="address"></a>address
 
