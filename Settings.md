@@ -18,9 +18,9 @@ add a computed property to get and set the value with the expected type
 
 To add a setting to an existing Section in the Settings Page.
 
-In the folder xdrip/View Controllers/SettingsViewController/View Models there's a ViewModel per section that can appear in a settings page. That file needs to be updated (example for NightScout settings, the file is xdrip/View Controllers/SettingsViewController/View Models/SettingsViewNightScoutSettingsViewModel.swift
+In the folder xdrip/View Controllers/SettingsViewController/View Models there's a ViewModel per section that can appear in a settings page. That file needs to be updated (example for NightScout settings, the file is xdrip/View Controllers/SettingsViewController/View Models/SettingsViewNightScoutSettingsViewModel.swift)
 
-Extend the enum Setting
+### <a name="extendenumsetting"></a>Extend the enum Setting
 
 The class in the file needs to be updated to support the new case.
 
@@ -54,9 +54,10 @@ cancelTitle:String?, eg "Cancel". Default value will be read from Text files<br>
 actionHandler: ((_ text: String) -> Void), what to do when user confirms the text, usually this will be to store the value in the setting. Also a value check can be done, eg check the length of a transmitter id<br>
 cancelHandler: (() -> Void)?, What to do when user cancels the change, usually it will be nil value
 
-#### <a name="callFunction"></a>zz
+#### <a name="callFunction"></a>callFunction
 
-#### <a name="onrowselect"></a>zz
+A function will be called. Example, in the Settings file SettingsViewGeneralSettingsViewModel.swift, there's a setting mgdl or mmol.<br>
+By clicking that row, the setting will swap from one to another, by calling a function.
 
 ### <a name="selectFromList"></a>func text(index: Int) -> String
 
