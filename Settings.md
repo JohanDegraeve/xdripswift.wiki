@@ -1,4 +1,17 @@
 - [Summary](#summary)
+- [Add a Setting](#addsetting)
+   - [Update UserDefaults](#updateuserdefault)
+   - [Add new setting to Settings View, existing Section in Settings Page](#addsettingtoexistingsection)
+      - [Extend the enum Setting](#extendenumsetting)
+      - [func onRowSelect(index: Int) -> SelectedRowAction](#onrowselect)
+         - [nothing](#nothing)
+         - [askText (title:String?, message:String?, keyboardType:UIKeyboardType?, placeHolder:String?, actionTitle:String?, cancelTitle:String?, actionHandler: ((_ text: String) -> Void), cancelHandler: (() -> Void)?)](#askText)
+         - [callFunction (function :(() -> Void))](#callFunction)
+         - [selectFromList (title:String?, data:[String], selectedRow:Int?, actionTitle:String?, cancelTitle:String?, actionHandler: ((_ index: Int) -> Void), cancelHandler: (() -> Void)?)](#selectFromList)
+      - [func accessoryType(index: Int) -> UITableViewCell.AccessoryType](#accessoryType)
+      - [func detailedText(index: Int) -> String?](#detailedText)
+      - [func uiView(index: Int) -> (view: UIView?, reloadSection: Bool)](#uiView)
+   - [To add a Section to the Settings Page](#addsettingwithnewsection)
 
 # <a name="summary"></a>Summary
 
