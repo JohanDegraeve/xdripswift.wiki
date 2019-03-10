@@ -4,6 +4,14 @@
 
 Settings are stored in UserDefaults, see xdrip/View Controllers/SettingsViewController/View Models/UserDefaults+Settings.swift
 
+Settings are updated by the user through several classes :
+
+* SettingsViewController : this is the main page for the settings. 
+
+* PickerViewController : is used whenever user needs to pick a value froma list (eg transmitter type)
+
+* In the View Models folder, there's a class per section in the settings. Example SettingsViewNightScoutSettingsViewModel . This class fetches and updates the data in the UserDefaults, it also gives info to the view controller about what type of data is expected from the user. 
+
 # <a name="addsetting"></a>Add a setting
 
 ## <a name="updateuserdefault"></a>Update UserDefaults
@@ -14,7 +22,7 @@ add a value to the enum Key
 
 add a computed property to get and set the value with the expected type
 
-## <a name="updateuserdefault"></a>Add Settings, existing Section in Settings Page
+## <a name="addsettingtoexistingsection"></a>Add new setting to Settings View, existing Section in Settings Page
 
 To add a setting to an existing Section in the Settings Page.
 
@@ -83,7 +91,28 @@ For the moment ony used for UISwitch, see https://developer.apple.com/documentat
 
 The returned view must include action to take when value of the UISwitch changes. This will usually be to change the value of the setting from on to off or vice versa.
 
-Example look at SettingsViewNightScoutSettingsViewModel.swift
+To see an xxample have a look at SettingsViewNightScoutSettingsViewModel.swift
+
+## <a name="addsettingwithnewsection"></a>To add a Section to the Settings Page
+
+Create a new file in the View Models folder, example SettingsViewNewSectionViewModel
+
+Define an enum Setting, which defines the settings in the new Section
+
+Define a class that implements SettingsViewModelProtocol, name the class SettingsViewNewSectionViewModel
+
+In the file SettingsViewController, search for the enum Section and add a case for the new Section
+
+On top of the file add a new instance of the new View Model<br>
+Example fileprivate var newSectionViewModel = SettingsViewNewSectionViewModel()<br>
+
+Now in file SettingsViewController, update all the functions defined in protocols UITableViewDataSource and UITableViewDelegate to support the new Section, the new code is similar to existing cases.
+
+In the new View Model, implement all the functions as defined in [Add new setting to Settings View, existing Section in Settings Page](#addsettingtoexistingsection)
+
+
+
+
 
 
 
