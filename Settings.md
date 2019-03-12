@@ -29,11 +29,11 @@ Settings are updated by the user through several classes :
 
 ## <a name="updateuserdefault"></a>Update UserDefaults
 
-Update file xdrip/View Controllers/SettingsViewController/View Models/UserDefaults+Settings.swift
+Update file xdrip/Extensions/UserDefaults.swift
 
 add a value to the enum Key
 
-add a computed property to get and set the value with the expected type
+add a computed property to get and set the value with the expected type - if the type of a property is enum, then you may need to add an additional property example of type String. Because it's not possible to add observers to type enum. See for Example transmitterTypeAsString and transmitterType
 
 ## <a name="addsettingtoexistingsection"></a>Add new setting to Settings View, existing Section in Settings Page
 
