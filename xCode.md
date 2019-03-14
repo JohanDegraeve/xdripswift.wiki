@@ -1,0 +1,4 @@
+- install cocoapods
+- checkout the project
+- open a Terminal session, go to the xdrip folder, run "pod install"
+- open the project with xdrip.xcworkspace (not the .xcodeproj file)
