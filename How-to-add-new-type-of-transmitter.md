@@ -51,6 +51,7 @@ type of peripheral and that works with only a receive and a transmit characteris
 The class handles the scanning, connect, services discovery, characteristics discover, subscribing to characteristic,
 connect and reconnect, connect after app launch 
 (app needs to connect at least once, then it will remember the address and reconnect automatically at next launch)
+It will also cancel the connection when there's no more reference to an instance of the class (deinit is called)
 
 If necessary, each of the functions in the protocols CBCentralManagerDelegate and CBPeripheralDelegatecan be overriden by the inheriting class.
 
