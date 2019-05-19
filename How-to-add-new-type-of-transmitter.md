@@ -74,6 +74,8 @@ Following specific transmitter classes exist:<br>
 
 * **CGMG5Transmitter**<br>
 
+* **CGMGNSEntryTransmitter**<br>
+
 
 # <a name="newtransmitters"></a>Steps to adding new (CGM) transmitter types
 
