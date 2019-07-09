@@ -80,6 +80,14 @@ cancelHandler: (() -> Void)?, What to do when user cancels the change, usually i
 A function will be called. Example, in the Settings file SettingsViewGeneralSettingsViewModel.swift, there's a setting mgdl or mmol.<br>
 By clicking that row, the setting will swap from one to another, by calling a function.
 
+#### <a name="selectFromList"></a>selectFromList
+
+A list must be shown to user form which user needs to pick one.
+
+#### <a name = "performSegue"></a>performSegue
+
+performSegue to be done with specified identifier
+
 ### <a name="selectFromList"></a>func text(index: Int) -> String
 
 Defines the text to be shown to the user. The text will appear on the left of the row. The value should come from the a Texts class  LINK TO LOCALIZATION
@@ -105,6 +113,24 @@ For the moment ony used for UISwitch, see https://developer.apple.com/documentat
 The returned view must include action to take when value of the UISwitch changes. This will usually be to change the value of the setting from on to off or vice versa.
 
 To see an xxample have a look at SettingsViewNightScoutSettingsViewModel.swift
+
+### <a name="completeSettingsViewRefreshNeeded"></a>func completeSettingsViewRefreshNeeded(index: Int) -> Bool
+
+In some cases, when changing a specific setting, other settings need to be enabled/disabled ...
+
+For example, when changing from master to follower or vice versa, some settings in other sections needs to be disabled. In that case the function should return true for the index that represents the master/follower setting
+
+### <a name="isEnabled"></a>func isEnabled(index: Int) -> Bool
+
+Is the setting enabled or not. For instance, dexcom share settings, if transmitter type is G5, then the user can't set the serial, so it will be disabled, ie return false
+
+### <a name="settingsRowText"></a>func settingsRowText(index:Int) -> String
+
+the text to be shown for a specific row in the Section
+
+### <a name="numberOfRows"></a>func numberOfRows() -> Int
+
+the number of rows in the section
 
 ## <a name="addsettingwithnewsection"></a>To add a Section to the Settings Page
 
