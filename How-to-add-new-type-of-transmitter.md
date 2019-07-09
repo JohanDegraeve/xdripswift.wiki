@@ -14,6 +14,9 @@
 		- [address](#address)
 		- [name](#name)
 		- [startScanning](#startScanning)
+                - [getConnectionStatus](#getConnectionStatus)
+                - [initiatePairing](#initiatePairing)
+                - [reset](#reset)
 	- [extend class BluetoothTransmitter](#extendclassbuetoothtransmitter)
 		- [initialize the super class BluetoothTransmitter](#initializebluetoothtransmitter)
 			- [BluetoothTransmitter.DeviceAddressAndName](#deviceaddressname)
@@ -41,6 +44,7 @@
 	- [MiaoMiao](#MiaoMiao)
 	- [xDripG4](#xDripG4)
 	- [Dexcom G5](#DexcomG5)
+        - [Dexcom G6](#DexcomG6)
 - [Use a transmitter class](#useatransmitterclass)
 	
 
@@ -74,6 +78,8 @@ Following specific transmitter classes exist:<br>
 
 * **CGMG5Transmitter**<br>
 
+* **CGMG6Transmitter**<br>
+
 * **CGMGNSEntryTransmitter**<br>
 
 
@@ -99,7 +105,7 @@ Add a new case for the new Transmittertype.
 
 The enum is of type String, the type of transmitter needs to be in the string value. This value will be used on the UI, eg for selecting the type of transmitter.
 
-You also need to update the function needsTransmitterId and canDetectNewSensor
+You also need to update the function needsTransmitterId, canDetectNewSensor, validateTransimtterId, defaultBatteryAlertLevel, startScanningAfterInit, batteryUnit, resetPossible
 
 ## <a name="protocolbluetoothtransmitterdelegate"></a>conform to protocol BluetoothTransmitterDelegate
 
@@ -151,6 +157,22 @@ This function is already implemented in the parent class BluetoothTransmitter, t
 ### <a name="startScanning"></a>startScanning
 
 This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
+
+### <a name="getConnectionStatus"></a>getConnectionStatus
+
+This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
+
+### <a name="initiatePairing"></a>initiatePairing
+
+This allows the user to initiate the pairing. Eg for Dexcom G5 and G6, the app needs to be in the foreground to do the pairing. When it's detected that the device needs pairing, a notification will be fired. This allows the user to open the app, at that moment the function initiatePairing can be called, and then a message can be sent back to the transmitter. For the moment only used for Dexcom G5 and G6
+
+For other transmitter types, this can be an empty function
+
+### <a name="reset"></a>reset
+
+Allows user to initate a reset transmitter. Only applicable for Dexcom G5 and G6
+
+For other transmitter types, this can be an empty function
 
 ## <a name="extendclassbuetoothtransmitter"></a>extend class BluetoothTransmitter
 
@@ -301,9 +323,16 @@ class CGMG4xDripTransmitter
 class CGMG5Transmitter
 
 * no backfilling
-* not yet tested with transmitter on sensor
+
+## <a name="DexcomG6"></a>Dexcom G6
+
+class CGMG6Transmitter
+
+* same functionality as Dexcom G5
 
 # <a name="useatransmitterclass"></a>Use a Transmitter class
+
+This is done in RootViewController and can be ignored for new transmitter types
 
 * conform to protocol CGMTransmitterDelegate
 
@@ -325,7 +354,13 @@ Specifically useful if first scan still needs to occur. May not be useful at all
   * func cgmTransmitterInfoReceived(glucoseData:inout [RawGlucoseData], transmitterBatteryInfo:TransmitterBatteryInfo?, sensorState:SensorState?, sensorTimeInMinutes:Int?, firmware:String?, hardware:String?)
 Can contain lots of data, like new readings (raw readings), ...
 
-  * cgmTransmitterNeedsPairing : Warn the user that app should stay in foreground
+  * cgmTransmitterNeedsPairing : Warn the user that app should be opened
+
+  * successfullyPaired : Inform the user that the transmitter successfully paired
+
+  * pairingFailed : Warn user that pairing failed
+
+  * reset(successful: Bool) : give result of transmitter reset
   
 * Define a variable of type CGMTransmitter and initialize it with any of the transmitter classes
 
