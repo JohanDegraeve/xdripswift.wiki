@@ -11,6 +11,10 @@
       - [func accessoryType(index: Int) -> UITableViewCell.AccessoryType](#accessoryType)
       - [func detailedText(index: Int) -> String?](#detailedText)
       - [func uiView(index: Int) -> (view: UIView?, reloadSection: Bool)](#uiView)
+      - [func completeSettingsViewRefreshNeeded(index: Int) -> Bool](#completeSettingsViewRefreshNeeded)
+      - [func isEnabled(index: Int) -> Bool](#isEnabled)
+      - [func settingsRowText(index:Int) -> String](#settingsRowText)
+      - [func numberOfRows() -> Int](#numberOfRows)
    - [To add a Section to the Settings Page](#addsettingwithnewsection)
 
 # <a name="summary"></a>Summary
