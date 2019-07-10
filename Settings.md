@@ -16,6 +16,7 @@
       - [func isEnabled(index: Int) -> Bool](#isEnabled)
       - [func settingsRowText(index:Int) -> String](#settingsRowText)
       - [func numberOfRows() -> Int](#numberOfRows)
+      - [func sectionTitle() -> String?](#sectionTitle)
    - [To add a Section to the Settings Page](#addsettingwithnewsection)
 
 # <a name="summary"></a>Summary
@@ -93,10 +94,6 @@ A list must be shown to user form which user needs to pick one.
 
 performSegue to be done with specified identifier
 
-### <a name="selectFromList"></a>func text(index: Int) -> String
-
-Defines the text to be shown to the user. The text will appear on the left of the row. The value should come from the a Texts class  LINK TO LOCALIZATION
-
 ### <a name="accessoryType"></a>func accessoryType(index: Int) -> UITableViewCell.AccessoryType
 
 Defines what kind of accessoryType to show when user clicks a row
@@ -136,6 +133,10 @@ the text to be shown for a specific row in the Section
 ### <a name="numberOfRows"></a>func numberOfRows() -> Int
 
 the number of rows in the section
+
+### <a name="sectionTitle"></a>func sectionTitle() -> String?
+
+the title of the section
 
 ## <a name="addsettingwithnewsection"></a>To add a Section to the Settings Page
 
