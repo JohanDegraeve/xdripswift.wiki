@@ -7,3 +7,5 @@
 [calibration](https://github.com/JohanDegraeve/xdripswift/wiki/Calibration)
 
 [settings](https://github.com/JohanDegraeve/xdripswift/wiki/Settings)
+
+[translations](https://github.com/JohanDegraeve/xdripswift/wiki/Translations)
