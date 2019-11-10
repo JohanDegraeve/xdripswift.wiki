@@ -9,6 +9,7 @@
          - [callFunction (function :(() -> Void))](#callFunction)
          - [selectFromList (title:String?, data:[String], selectedRow:Int?, actionTitle:String?, cancelTitle:String?, actionHandler: ((_ index: Int) -> Void), cancelHandler: (() -> Void)?)](#selectFromList)
          - [performSegue(withIdentifier: String)](#performSegue)
+         - [showInfoText](#showInfoText)
       - [func accessoryType(index: Int) -> UITableViewCell.AccessoryType](#accessoryType)
       - [func detailedText(index: Int) -> String?](#detailedText)
       - [func uiView(index: Int) -> (view: UIView?, reloadSection: Bool)](#uiView)
@@ -21,7 +22,7 @@
 
 # <a name="summary"></a>Summary
 
-Settings are stored in UserDefaults, see xdrip/View Controllers/SettingsViewController/View Models/UserDefaults+Settings.swift
+Settings are stored in UserDefaults, see xdrip/View Controllers/SettingsViewController/View Models/UserDefaults.swift Charts userdefaults are in a seperate file UserDefaults+charts.swift
 
 Settings are updated by the user through several classes :
 
@@ -93,6 +94,10 @@ A list must be shown to user form which user needs to pick one.
 #### <a name = "performSegue"></a>performSegue
 
 performSegue to be done with specified identifier
+
+#### <a name = "showinfotext"></a>showInfoText
+
+To show information to the user
 
 ### <a name="accessoryType"></a>func accessoryType(index: Int) -> UITableViewCell.AccessoryType
 
