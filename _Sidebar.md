@@ -8,4 +8,6 @@
 
 [settings](https://github.com/JohanDegraeve/xdripswift/wiki/Settings)
 
+[M5Stack](https://github.com/JohanDegraeve/xdripswift/wiki/M5Stack)
+
 [translations](https://github.com/JohanDegraeve/xdripswift/wiki/Translations)
