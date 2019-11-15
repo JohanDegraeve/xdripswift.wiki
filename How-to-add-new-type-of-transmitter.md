@@ -45,6 +45,8 @@
 	- [xDripG4](#xDripG4)
 	- [Dexcom G5](#DexcomG5)
         - [Dexcom G6](#DexcomG6)
+        - [Bubble](#Bubble)
+        - [Droplet-1](#Droplet-1)
 - [Use a transmitter class](#useatransmitterclass)
 	
 
@@ -329,6 +331,10 @@ class CGMG5Transmitter
 class CGMG6Transmitter
 
 * same functionality as Dexcom G5
+
+## <a name="Bubble"></a>Bubble
+
+## <a name="Droplet-1"></a>Droplet-1
 
 # <a name="useatransmitterclass"></a>Use a Transmitter class
 
