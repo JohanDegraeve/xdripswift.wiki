@@ -59,7 +59,7 @@ connect and reconnect, connect after app launch
 (app needs to connect at least once, then it will remember the address and reconnect automatically at next launch)
 It will also cancel the connection when there's no more reference to an instance of the class (deinit is called)
 
-If necessary, each of the functions in the protocols CBCentralManagerDelegate and CBPeripheralDelegate can be overriden by the inheriting class.
+If necessary, each of the functions in the protocols CBCentralManagerDelegate and CBPeripheralDelegate can be overriden by the inheriting class. This is necessary for instance of the transmitter uses more than just a receive and a transmit characteristic, like for example Dexcom
 
 The protocol **BluetoothTransmitterDelegate** defines functions that allow to pass bluetooth activity information from the 
 BluetoothTransmitter class to a specific transmitter class. Example when a disconnect occurs, the BlueToothTransmitter class 
@@ -83,6 +83,14 @@ Following specific transmitter classes exist:<br>
 * **CGMG6Transmitter**<br>
 
 * **CGMGNSEntryTransmitter**<br>
+
+* **CGMBlueReaderTransmitter**<br>
+
+* **CGMDroplet1Transmitter**<br>
+
+* **CGMBubbleTransmitter**<br>
+
+* **CGMBluconTransmitter**<br>
 
 
 # <a name="newtransmitters"></a>Steps to adding new (CGM) transmitter types
