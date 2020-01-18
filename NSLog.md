@@ -14,8 +14,6 @@ You can also leave out the redirection to file.
 
 You can now send the file to anyone else who wants to give support.<br>
 Or to view the contents in real time while testing
-- open a second terminal session
-- go to Downloads folder<br>
-cd Downloads
+- open a second terminal session (or the same as the first if you don't need the output in a file)
 - type:<br>
-tail -f xdriplog.txt | awk -F "xDrip-NSLog " '{print $2}'
+/Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | awk '{split($0, a,"xDrip-NSLog ") ; if (length(a) > 1) print a[2] }'
