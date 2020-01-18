@@ -6,8 +6,16 @@ When enabled, all logging can be viewed on a Mac:
 - change directory to Downloads folder , type :
 cd Downloads
 - copy paste this :
-/Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | grep xDrip-NSLog | awk -F "xDrip-NSLog " '{print $2}'  > xdriplog.txt
+/Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | grep xDrip-NSLog > xdriplog.txt
 and press enter
 
 Now use the app, all logging information can be found in the file xdriplog.txt
 You can also leave out the redirection to file.
+
+You can now send the file to anyone else who wants to give support.
+Or to view the contents in real time while testing
+- open a second terminal session
+- go to Downloads folder
+cd Downloads
+- type:
+tail -f xdriplog.txt | awk -F "xDrip-NSLog " '{print $2}'
