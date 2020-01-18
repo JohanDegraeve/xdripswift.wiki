@@ -5,7 +5,7 @@ When enabled, all logging can be viewed on a Mac:
 - Open a Terminal session (on Mac click Search button top right, type 'Terminal', double click on the Terminal app)
 - change directory to Downloads folder , type :
 cd Downloads
-- copy paste this :
+- copy paste this :<br>
 /Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | grep xDrip-NSLog > xdriplog.txt
 and press enter
 
