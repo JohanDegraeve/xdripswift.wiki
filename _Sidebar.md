@@ -1,6 +1,6 @@
 # For users
 
-[Calendar Events - Apple Watch](https://github.com/JohanDegraeve/xdripswift/wiki/Calendar-Events---Apple-Watchs)
+[Calendar Events - Apple Watch](https://github.com/JohanDegraeve/xdripswift/wiki/Calendar-Events---Apple-Watch)
 
 # For developers
 
