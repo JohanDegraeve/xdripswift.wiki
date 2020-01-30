@@ -1,4 +1,4 @@
-- install cocoapods
+- install cocoapods : open a Terminal session, type "$ sudo gem install cocoapods"
 - checkout the project
 - open a Terminal session, go to the xdrip folder, run "pod install"
 - open https://developer.apple.com/account/resources/identifiers/list and log in (you must have a developer account off course)
