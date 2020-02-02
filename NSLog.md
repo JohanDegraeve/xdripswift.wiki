@@ -12,7 +12,7 @@ and press enter
 Now use the app, all logging information can be found in the file xdriplog.txt<br>
 You can also leave out the redirection to file.
 
-You can now send the file to anyone else who wants to give support.<br>
+You can now send the file to anyone else who wants to give support.<br><br>
 Or to view the contents in real time while testing
 - open a second terminal session (or the same as the first if you don't need the output in a file)
 - type:<br>
