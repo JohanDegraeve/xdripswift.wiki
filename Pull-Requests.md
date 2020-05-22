@@ -16,7 +16,7 @@ parameters and return values
   * Comments should be complete and readable, not in short hand.
   * the comment explains what the statement does, possibily explain also why it's done. If it's a piece of code where you've been thinking why you do it like this, write that explanation also in the comment. Others (or maybe even yourself just two weeks later) may be asking the same question when they would just be reading the code without the comments.
   * in case of doubt : just think what a reader may be asking himself when trying to understand your code. Write down the answer to that question
-* do not comment out code, in stead delete it
+* do not comment out code that is not useful anymore, in stead delete it
 * when commiting code, describe as detailed as possible what you did. (there' an option to first write your commit message in a text then use that file, eg if your commit message is in commit.txt, then you commit with 'git commit -F commit.txt')
 
 # In case of doubt :
