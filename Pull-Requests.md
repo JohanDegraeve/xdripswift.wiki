@@ -1,4 +1,4 @@
-Contributions (Pull Requests) will help the project to grow. However I must be able to maintain the project in the future. Therefore I'm asking to document your code.
+Contributions (Pull Requests) will help the project to grow. However I or maybe other developers that want to contribute, must be able to maintain and extend the project in the future. Therefore I'm asking to document your code.
 
 I will review and try to understand every line of code. Possibly I will rewrite and/or reshuffle a lot of your code and maybe also add comments, which is a good sign because it means I've understood your code.
 
