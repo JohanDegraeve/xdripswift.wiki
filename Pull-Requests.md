@@ -2,7 +2,7 @@ Contributions (Pull Requests) will help the project to grow. However I or maybe 
 
 I will review and try to understand every line of code. Possibly I will rewrite and/or reshuffle a lot of your code and maybe also add comments, which is a good sign because it means I've understood your code.
 
-To help my understand your code, apply following good practices.
+To help me and others understand your code, apply following good practices.
 
 # Good practices :
 * document functions
