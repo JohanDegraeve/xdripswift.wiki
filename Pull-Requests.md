@@ -1,12 +1,12 @@
-Contributions (Pull Requests) will help the project to grow. However I or maybe other developers that want to contribute, must be able to maintain and extend the project in the future. Therefore I'm asking to document your code.
+Contributions (Pull Requests) will help the project to grow. However I or maybe other developers that want to contribute, must be able to maintain and extend the project in the future. Therefore I'm asking you to document your code.
 
 I will review and try to understand every line of code. Possibly I will rewrite and/or reshuffle a lot of your code and maybe also add comments, which is a good sign because it means I've understood your code.
 
-To help me and others understand your code, apply following good practices.
+To help me and others understand your code, apply the following good practices.
 
 # Good practices :
 * document functions
-  * there are multiple sources on the Internet that explain how to document functions in Swift, inclusive 
+  * there are multiple sources on the Internet that explain how to document functions in Swift, including 
 parameters and return values
   * don't hesitate to add multiple lines of explanation 
 * document classes
@@ -14,15 +14,15 @@ parameters and return values
 * add inline comments 
   * to every (or almost every) statement. 
   * Comments should be complete and readable, not in short hand.
-  * the comment explains what the statement does, possibily explain also why it's done. If it's a piece of code where you've been thinking why you do it like this, write that explanation also in the comment. Others (or maybe even yourself just two weeks later) may be asking the same question when they would just be reading the code without the comments.
-  * in case of doubt : just think what a reader may be asking himself when trying to understand your code. Write down the answer to that question
+  * the comment explains what the statement does, possibily explains also why it's done. If it's a piece of code where you've been thinking why you do it like this, write that explanation also in the comment. Others (or maybe even yourself just two weeks later) may be asking the same question when they would just be reading the code without the comments.
+  * in case of doubt : just think what a reader may be asking themselves when trying to understand your code. Write down the answer to that question
 * do not comment out code that is not useful anymore, delete it
-* when commiting code, describe as detailed as possible what you did. (there' an option to first write your commit message in a text then use that file, eg if your commit message is in commit.txt, then you commit with 'git commit -F commit.txt')
+* when commiting code, describe as detailed as possible what you did. (there's an option to first write your commit message in a text then use that file, eg if your commit message is in commit.txt, then you commit with 'git commit -F commit.txt')
 
 # In case of doubt :
 While writing code : try to put your brain let's say 2 weeks in the future. Try to figure out if you would understand in just two weeks what you've done and why you've done it that why and why not another way. If you doubt then add more comments.
 
 # Not so good practices :
-* make suggestions how to do things in stead of writing code
+* make suggestions how to do things instead of writing code
 * refer to other projects 
 * ...
