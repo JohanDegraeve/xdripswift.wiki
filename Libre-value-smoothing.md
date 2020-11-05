@@ -1,12 +1,12 @@
-### Libre values can be smoothed.
+### Libre value smoothed with xDrip4iOS.
 
-It uses Savitzky Golay with filterwidth which is quite an agressive smoothing. When smoothing for eg 8 hours (maximum amount of readings that Libre can send), high peaks (or dips) may be strongly flattened.
-His would only be applicable if Libre hasn't been read for longer period.
-If the Libre is read every 5 minutes, then it's only the last value that will be smoothed in a less agressive way
+xDrip4iOS uses Savitzky Golay with filterwidth 5 which is quite an agressive smoothing. When smoothing the values of 8 hours (maximum amount of readings that Libre can send), high peaks (or dips) may be strongly flattened.
+This would only be applicable if Libre hasn't been read for longer period.
+If the Libre is read every 5 minutes, then the smoothing of peaks will be less. This is because we only use the last reading. When processing the last reading, then we don't know yet that the reading is a peak (or dip). The algorithm assumes that the readings will continue to go up or down at the same spead as the last 5 minutes. As a result, when reading every 5 minutes, smoothing will be less
 
 ### Sample smoothing result for 15 minutes of readings
 
-
+This is an example of smoothing of 15 minutes of readings.
 
 ![image 1](https://user-images.githubusercontent.com/13840461/98273125-30d6c580-1f92-11eb-8337-c3be5df78e9a.png)
 
