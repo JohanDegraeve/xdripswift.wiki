@@ -2,6 +2,8 @@
 
 [Calendar Events - Apple Watch](https://github.com/JohanDegraeve/xdripswift/wiki/Calendar-Events---Apple-Watch)
 
+[Libre value smoothing](https://github.com/JohanDegraeve/xdripswift/wiki/Libre-value-smoothing)
+
 # For developers
 
 [xCode](https://github.com/JohanDegraeve/xdripswift/wiki/xCode)
