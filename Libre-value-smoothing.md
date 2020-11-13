@@ -13,7 +13,7 @@ When processing the last reading, then we don't know yet that the reading is a p
 
 The smoothing needs to be enabled in the developer settings.
 
-Before using the resulting values, the existing readings of the last 10 minutes will be deleted, and then recreated using the  new smoothed values.
+Before using the resulting values, the existing readings of the last 10 minutes will be deleted, and then recreated using the  new smoothed values. This is done to come with a more accurate result, because the resulting values at 10 and 5 minutes are smoothed based a full range of readings (and not values based on linear regression)
 
 ### Sample smoothing result for 15 minutes of readings
 
