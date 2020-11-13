@@ -29,4 +29,10 @@ This is an example of smoothing of 15 minutes of readings.
 
 ![image 6](https://user-images.githubusercontent.com/13840461/98273446-8f9c3f00-1f92-11eb-8950-51d0a23ccff4.png)
 
+![image 7](https://user-images.githubusercontent.com/13840461/99123864-5ce0ef00-2601-11eb-9493-3437548cd240.png)
 
+![image 8](https://user-images.githubusercontent.com/13840461/99124840-37ed7b80-2603-11eb-9f17-346997141b4b.png)
+
+![image 9](https://user-images.githubusercontent.com/13840461/99123942-800b9e80-2601-11eb-88ad-15571712f7b2.png)
+
+![image 10](https://user-images.githubusercontent.com/13840461/99123990-93b70500-2601-11eb-8ed4-2977491f8959.png)
