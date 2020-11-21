@@ -16,7 +16,7 @@
 
 [settings](https://github.com/JohanDegraeve/xdripswift/wiki/Settings)
 
-[Glucose Chart] (https://github.com/JohanDegraeve/xdripswift/wiki/Glucose-Chart)
+[Glucose Chart](https://github.com/JohanDegraeve/xdripswift/wiki/Glucose-Chart)
 
 [translations](https://github.com/JohanDegraeve/xdripswift/wiki/Translations)
 
