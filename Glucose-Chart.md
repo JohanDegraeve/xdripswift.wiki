@@ -19,5 +19,5 @@ If the app receives a [memory warning](https://github.com/JohanDegraeve/xdripswi
 
 ## clean up when going to the background
 
-When the app [goes to the background](https://github.com/JohanDegraeve/xdripswift/blob/2a3927ee271ec73be2f25d8c1793e2498a98da46/xdrip/Managers/Charts/GlucoseChartManager.swift#L607), then also all data in the chartManager is set to nil
+When the app [goes to the background](https://github.com/JohanDegraeve/xdripswift/blob/2a3927ee271ec73be2f25d8c1793e2498a98da46/xdrip/View%20Controllers/Root%20View%20Controller/RootViewController.swift#L373), then also all data in the chartManager is set to nil
 
