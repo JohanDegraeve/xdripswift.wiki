@@ -8,7 +8,7 @@ The chart stores glucose points in [glucoseChartPoints](https://github.com/Johan
 
 While user is panning backward, the glucoseChartPoints array will get bigger and bigger, which will slow down the panning.
 To avoid that, a clean up of the array if a maximum number of elements is stored. This maximum is defined in [the constant maximumElementsInGlucoseChartPointsArray:Int](https://github.com/JohanDegraeve/xdripswift/blob/master/xdrip/Constants/ConstantsGlucoseChart.swift#L99)
-When this amount is reached, the array is renewed (ie emptied) and rebuild with new glucoseChartPoints, depending on where in time the user is currently looking at
+When this amount is reached, the array is renewed (ie emptied) and rebuilt with new glucoseChartPoints, depending on where in time the user is currently looking at
 
 This variable is set by testing on an old iPhone SE, seeing when the panning is getting slowed down.
 
