@@ -46,3 +46,12 @@ This is an example of smoothing 15 minutes of readings (just as an example to sh
 ![image 9](https://user-images.githubusercontent.com/13840461/99123942-800b9e80-2601-11eb-88ad-15571712f7b2.png)
 
 ![image 10](https://user-images.githubusercontent.com/13840461/99123990-93b70500-2601-11eb-8ed4-2977491f8959.png)
+
+### Important classes
+
+https://github.com/JohanDegraeve/xdripswift/blob/master/xdrip/Extensions/Array.swift
+
+Smoothing is applied in the function parseLibre1Data in https://github.com/JohanDegraeve/xdripswift/blob/master/xdrip/BluetoothTransmitter/CGM/Libre/Utilities/LibreDataParser.swift
+
+There's additional processing in function processNewGlucoseData in https://github.com/JohanDegraeve/xdripswift/blob/master/xdrip/View%20Controllers/Root%20View%20Controller/RootViewController.swift
+
