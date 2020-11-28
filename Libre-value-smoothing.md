@@ -1,19 +1,29 @@
 ### Libre value smoothed with xDrip4iOS.
 
 Libre values are usually not smooth. Goal is to smoothen the values.
+xDrip4iOS uses Savitzky Golay algorithm as explained [here](http://195.134.76.37/applets/AppletSmooth/Appl_Smooth2.html#:~:text=Savitzky%2DGolay%20algorithm,the%20new%20smoothed%20data%20point.)
 
-Smoothening happens on the first 16 per minute values that the Libre sends.
+Smoothening is done in two steps: 
 
-Also the 32 per 15 minutes values will be smoothed but these will only be used if the app did not read values for more than 15 minutes.
+1. First the per minute values are smoothed. Libre always sends per minute values for the latest 16 minutes. Previous readings will be stored, up to maximum 64, as a result the 64 latest per minute readings will be smoothed. Here a filterWidth of 5 is used, and applied 2 times.
+1. As a second step, smooth per 5 minutes : every value in the range of 16 (up to 64) per minute readings, will be smoothed with values from 5, 10, 15 minutes before and 5, 10, 15 minutes after, with a filterWidth of 3, and applied 3 times.
+The reason to do an additional smoothing per 5 minutes, is because in the end, xDrip4iOS will only show a reading every 5 minutes, and not per minute.
 
-If enabled, then xDrip4iOS uses Savitzky Golay with filterwidth 5 which is quite an agressive smoothing. When smoothing the values of 8 hours (maximum amount of readings that Libre can send), high peaks (or dips) may be strongly flattened.
+Also the 32 per 15 minutes values will be smoothed but these will only be used if the app did not read values for more than 15 minutes. Here the filterWidth is 4, which is quite agressive. When smoothing the values of 8 hours (maximum amount of readings that Libre can send), high peaks (or dips) may be strongly flattened.
 This would only be applicable if Libre hasn't been read for longer period.
 If the Libre is read every 5 minutes, then the smoothing of peaks will be less because it's per minute. 
-When processing the last reading, then we don't know yet that the reading is a peak (or dip). The algorithm assumes that the readings will continue to go up or down at the same speed as the last 5 minutes. As a result, when reading every 5 minutes, smoothing will be less
+
+When processing the last reading, then we don't know yet that the reading is a peak (or dip). The algorithm assumes that the readings will continue to go up or down at the same speed as the last 5 minutes. As a result, the last reading may still not be very well smoothed (a trick is being tested for this namely to use the reading of 3 minutes ago as the current reading and not to use the latest 3 readings)
 
 The smoothing needs to be enabled in the developer settings.
 
-Before using the resulting values, the existing readings of the last 10 minutes will be deleted, and then recreated using the  new smoothed values. This is done to come with a more accurate result, because the resulting values at 10 and 5 minutes are smoothed based a full range of readings (and not values based on linear regression)
+Before using the resulting values, the existing readings of the last 21 minutes will be deleted, and then recreated using the  new smoothed values.
+
+### here some final results.
+
+![image 11](https://user-images.githubusercontent.com/13840461/100526947-15945a00-31ce-11eb-8418-0e9f7b903fa7.jpg)
+
+![image 11](https://user-images.githubusercontent.com/13840461/100526964-365caf80-31ce-11eb-84c3-12d9043076d4.jpg)
 
 ### Sample smoothing result for 15 minutes of readings
 
