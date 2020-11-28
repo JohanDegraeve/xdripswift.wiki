@@ -27,7 +27,7 @@ Before using the resulting values, the existing readings of the last 21 minutes 
 
 ### Sample smoothing result for 15 minutes of readings
 
-This is an example of smoothing of 15 minutes of readings.
+This is an example of smoothing 15 minutes of readings (just as an example to show how it's done)
 
 ![image 1](https://user-images.githubusercontent.com/13840461/98273125-30d6c580-1f92-11eb-8337-c3be5df78e9a.png)
 
