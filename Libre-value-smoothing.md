@@ -13,7 +13,7 @@ Also the 32 per 15 minutes values will be smoothed but these will only be used i
 This would only be applicable if Libre hasn't been read for longer period.
 If the Libre is read every 5 minutes, then the smoothing of peaks will be less because it's per minute. 
 
-When processing the last reading, then we don't know yet that the reading is a peak (or dip). The algorithm assumes that the readings will continue to go up or down at the same speed as the last 5 minutes. As a result, the last reading may still not be very well smoothed (a trick is being tested for this namely to use the reading of 3 minutes ago as the current reading and not to use the latest 3 readings)
+When processing the last reading, then we don't know yet that the reading is a peak (or dip). The algorithm assumes that the readings will continue to go up or down at the same speed as the last 5 minutes. As a result, the last reading may still not be very well smoothed.
 
 The smoothing needs to be enabled in the developer settings.
 
