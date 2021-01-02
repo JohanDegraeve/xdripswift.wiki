@@ -6,6 +6,7 @@ xDrip4iOS uses Savitzky Golay algorithm as explained [here](http://195.134.76.37
 Smoothening is done in two steps: 
 
 1. First the per minute values are smoothed. Libre always sends per minute values for the latest 16 minutes. Previous readings will be stored, up to maximum 64, as a result the 64 latest per minute readings will be smoothed. Here a filterWidth of 5 is used, and applied 2 times.
+1. A Kalman filter is applied with noiseFilter 2.5. This still needs further testing, the code can be found here : https://github.com/JohanDegraeve/xdripswift/blob/5494500adc9c94d228596c2a282e83e1ed94470a/xdrip/BluetoothTransmitter/CGM/Libre/Utilities/LibreSmoothing.swift#L37
 1. As a second step, smooth per 5 minutes : every value in the range of 16 (up to 64) per minute readings, will be smoothed with values from 5, 10, 15 minutes before and 5, 10, 15 minutes after, with a filterWidth of 3, and applied 3 times.
 The reason to do an additional smoothing per 5 minutes, is because in the end, xDrip4iOS will only show a reading every 5 minutes, and not per minute.
 
