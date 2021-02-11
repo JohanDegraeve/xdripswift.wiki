@@ -17,3 +17,8 @@ Actually release 4.5.17 was quite an important fix related to those crashes.
 The app has an option to send an issue report. In both cases described above, this doesn't help.
 If iOS decides to kill the app, I will not see this in the issue report, and if I would, I would not be able to help.
 Also crashes due to software bugs are not visible in the issue report.
+
+# other reasons
+
+There could off course be other reasons, maybe the battery of your transmitter is low. Maybe there are other functional errors that cause not being able to reconnect (Libre 2 is not yet stable for instance).
+Those kind of errors I should be able to see in the issue report, however not always easy to solve
