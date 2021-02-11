@@ -13,7 +13,7 @@ On the new iPhone, the app is very stable
 
 # real crashes due to software bugs.
 
-They do happen and if it happens you should have a message from iOS, asking to send crash logs. Please do. I do try to process them, the contain interesting information.
+They do happen and if it happens you should have a message from iOS, asking to send crash logs. Please do. I do try to process them, they contain interesting information.
 Actually release 4.5.17 was quite an important fix related to those crashes.
 
 # Issue report ?
