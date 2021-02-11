@@ -4,7 +4,7 @@
 
 [Libre value smoothing](https://github.com/JohanDegraeve/xdripswift/wiki/Libre-value-smoothing)
 
-[xDrip4iOS suddenly stops giving readings] (https://github.com/JohanDegraeve/xdripswift/wiki/xDrip4iOS-suddenly-stops-giving-readings)
+[xDrip4iOS suddenly stops giving readings](https://github.com/JohanDegraeve/xdripswift/wiki/xDrip4iOS-suddenly-stops-giving-readings)
 
 # For developers
 
