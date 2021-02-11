@@ -5,8 +5,9 @@ There are many reasons why the app my stop giving readings, not all of them are 
 This is the most frequent reason, and sometimes quite difficult to solve.
 
 I've experienced that it may help to : 
-* remove other apps, 
-* make sure there's enough memory free on your phone.
+* remove other apps 
+* make sure there's enough memory free on your phone
+* force close other apps
 
 I recently (jan 2021) upgraded from iPhone SE 2016 to iPhone SE 2020. The iPhone SE 2016 had become unusable after upgrade to iOS 14. The app was too unstable.
 On the new iPhone, the app is very stable
