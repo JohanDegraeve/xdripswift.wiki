@@ -6,6 +6,8 @@
 
 [xDrip4iOS suddenly stops giving readings](https://github.com/JohanDegraeve/xdripswift/wiki/xDrip4iOS-suddenly-stops-giving-readings)
 
+[Snooze missed reading alerts](https://github.com/JohanDegraeve/xdripswift/wiki/Snooze-missed-reading-alerts)
+
 # For developers
 
 [xCode](https://github.com/JohanDegraeve/xdripswift/wiki/xCode)
