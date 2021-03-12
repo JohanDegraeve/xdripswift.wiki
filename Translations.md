@@ -1,6 +1,7 @@
 For those who want to translate.
 
 The text files are here : https://github.com/JohanDegraeve/xdripswift/tree/master/xdrip/Storyboards
+and here https://github.com/JohanDegraeve/xdripswift/tree/master/xDrip4iOS%20Widget/Texts
 
 Ideally you 
 * create a github account
