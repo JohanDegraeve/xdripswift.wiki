@@ -8,7 +8,7 @@ Ideally you
 * in github, edit the language files 
 ** translate the text on the right of the '=', keep the double quotes and keep the ';' at the end 
 * if a language is missing, let me know, I'll add the folder
-* make a pull request in github
+* make a pull request in github, or just send an email with a link to your repository on github, to xdrip@proximus.be
 
 ![image](https://user-images.githubusercontent.com/13840461/110941496-bef3fb80-8338-11eb-9aa6-1a25508e5871.png)
 
