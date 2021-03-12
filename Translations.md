@@ -7,6 +7,7 @@ Ideally you
 * fork the project
 * in github, edit the language files 
 ** translate the text on the right of the '=', keep the double quotes and keep the ';' at the end 
+** don't forget to save the file after translating
 * if a language is missing, let me know, I'll add the folder
 * make a pull request in github, or just send an email with a link to your repository on github, to xdrip@proximus.be
 
