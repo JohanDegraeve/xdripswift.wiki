@@ -4,6 +4,7 @@ The text files are here : https://github.com/JohanDegraeve/xdripswift/tree/maste
 and here https://github.com/JohanDegraeve/xdripswift/tree/master/xDrip4iOS%20Widget/Texts
 
 Use the right subfolder, depending on the language you want to translate to (eg ru.lproj for Russian)
+
 If a language is missing, let me know, I'll add the folder
 
 Ideally you 
