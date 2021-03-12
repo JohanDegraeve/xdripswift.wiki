@@ -9,3 +9,4 @@ Ideally you
 ** translate the text on the right of the '=', keep the double quotes and keep the ';' at the end 
 * if a language is missing, let me know, I'll add the folder
 * make a pull request in github
+
