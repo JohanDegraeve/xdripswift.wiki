@@ -1,6 +1,6 @@
 There are many reasons why the app my stop giving readings, not all of them are crashes
 
-# iOS decides to kill the app
+# iOS decides remove the app from memory
 
 This is the most frequent reason, and sometimes quite difficult to solve.
 
