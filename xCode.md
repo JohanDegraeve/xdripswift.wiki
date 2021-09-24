@@ -10,9 +10,15 @@ https://raw.githubusercontent.com/JohanDegraeve/xdripswift/0d485d1978bf90fb51b3a
 
 edit the file xDripConfigOverride.xcconfig and fill in your own development team XDRIP_DEVELOPMENT_TEAM
 
+
 example
 XDRIP_DEVELOPMENT_TEAM = ABCDEFGH
 
+To update allso the version number (which is only required if you submit to appstore or testflight)
+create a file named xdrip/VersionOverride.xcconfig 
+write in it (as example)
+XDRIP_MARKETING_VERSION = 4.7.2
+CURRENT_PROJECT_VERSION = 4166
 
 - open the project with xdrip.xcworkspace (not the .xcodeproj file)
 - xcode should automatically create certificate and mobile provisioning files
