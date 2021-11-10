@@ -12,7 +12,7 @@ copy paste this :<br>
 and press enter
   * to view only logs for a specific Category, example here the logs created for Category BluetoothTransmitter and category CGMG5 (all categories are here : https://github.com/JohanDegraeve/xdripswift/blob/master/xdrip/Constants/ConstantsLog.swift)<br>
 copy paste this (the number 4168 is the app build number and may need to bemodified):<br>
-/Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | grep --line-buffered 'CGMG5\|BlueToothTransmitter' | awk -F "4168 " '{print $2}'
+/Applications/Apple\ Configurator\ 2.app/Contents/MacOS/cfgutil syslog | grep --line-buffered 'CGMG5\\\|BlueToothTransmitter' | awk -F "4168 " '{print $2}'
 
 Now use the app, all logging information can be found in the file xdriplog.txt<br>
 You can also leave out the redirection to file.
