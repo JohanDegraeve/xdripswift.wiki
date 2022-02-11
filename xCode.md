@@ -1,7 +1,5 @@
 - install Cocoapods : open a Terminal session, type "sudo gem install cocoapods"
-  - On Mac M1
-     - Open Terminal with Rosetta
-     - install cocoapods (gum install cocoapods)
+  - On Mac M1, in the Terminal session
      - run the command "sudo arch -x86_64 gem install ffi"
      - run the command "arch -x86_64 pod install"
 sudo arch -x86_64 gem install ffi
