@@ -1,4 +1,10 @@
-- install Cocoapods : open a Terminal session, type "$ sudo gem install cocoapods"
+- install Cocoapods : open a Terminal session, type "sudo gem install cocoapods"
+  - On Mac M1
+     - Open Terminal with Rosetta
+     - install cocoapods (gum install cocoapods)
+     - run the command "sudo arch -x86_64 gem install ffi"
+     - run the command "arch -x86_64 pod install"
+sudo arch -x86_64 gem install ffi
 - checkout the project
 - open a Terminal session, go to the xdrip folder, run "pod install"
 - open https://developer.apple.com/account/resources/identifiers/list and log in (you must have a developer account off course)
