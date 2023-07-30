@@ -1,10 +1,6 @@
-- install Cocoapods : open a Terminal session, type "sudo gem install cocoapods"
-  - On Mac M1, in the Terminal session
-     - run the command "sudo arch -x86_64 gem install ffi"
-     - run the command "arch -x86_64 pod install"
-sudo arch -x86_64 gem install ffi
+You can find detailed instructions here https://xdrip4ios.readthedocs.io/en/latest/install/build/#configure-the-override-file
+
 - checkout the project
-- open a Terminal session, go to the xdrip folder, run "pod install"
 - open https://developer.apple.com/account/resources/identifiers/list and log in (you must have a developer account off course)
 - create a new app
 - enable healthkit, choose a name, and a bundle id
@@ -14,6 +10,7 @@ https://raw.githubusercontent.com/JohanDegraeve/xdripswift/0d485d1978bf90fb51b3a
 
 edit the file xDripConfigOverride.xcconfig and fill in your own development team XDRIP_DEVELOPMENT_TEAM
 
+uncomment the line with XDRIP_DEVELOPMENT_TEAM and MAIN_APP_BUNDLE_IDENTIFIER
 
 example
 XDRIP_DEVELOPMENT_TEAM = ABCDEFGH
