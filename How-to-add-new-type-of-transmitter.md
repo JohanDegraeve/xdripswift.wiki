@@ -95,15 +95,18 @@ Following specific transmitter classes exist:<br>
 
 # <a name="newtransmitters"></a>Steps to adding new (CGM) transmitter types
 
-Every new type of bluetoothtransmitter needs to
+For every new type of bluetoothtransmitter you need to
 
 * extend BluetoothTransmitter
-* conform to the protocol BluetoothTransmitterDelegate.
-* update CGMTransmitter.swift
+* update BluetoothPeripheralType
 
 If it's a CGM transmitter (it could also be a bloodglucose meter that transmits data over bluetooth)
 
 * conform to the protocol CGMTransmitter
+* update CGMTransmitter.swift and add a new type
+
+If there's a new category (eg CGM is a category, M5Stack is a category)
+* update BluetoothPeripheralCategory and add a new category
 
 ## <a name="updatecgmtransmitterswift"></a>update CGMTransmitter.swift
 
@@ -111,11 +114,11 @@ The file is xdrip/Transmitter/CGMBluetoothTransmitter/CGMTransmitter.swift
 
 This file has an enum CGMTransmitterType with a case per type.
 
-Add a new case for the new Transmittertype.
+Add a new case for the new CGM transmittertype.
 
 The enum is of type String, the type of transmitter needs to be in the string value. This value will be used on the UI, eg for selecting the type of transmitter.
 
-You also need to update the function needsTransmitterId, canDetectNewSensor, validateTransimtterId, defaultBatteryAlertLevel, startScanningAfterInit, batteryUnit, resetPossible
+You also need to update the function sensorType, canDetectNewSensor, allowManualSensorStart, defaultBatteryAlertLevel, batteryUnit
 
 ## <a name="protocolbluetoothtransmitterdelegate"></a>conform to protocol BluetoothTransmitterDelegate
 
