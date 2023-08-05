@@ -1,4 +1,4 @@
-### This page needs to be udpated - bluetooth modules are currently being redesigned
+### This page needs to be updated - bluetooth management has been changed since this page was first written
 
 - [Summary](#summary)
 - [Steps for adding new transmitter types](#newtransmitters)
@@ -124,68 +124,7 @@ You also need to update the function sensorType, canDetectNewSensor, allowManual
 
 The protocol is used to pass back information from the BluetoothTransmitter class to the specific Transmitter class.
 
-The functions that need to be implemented:
-
-### <a name="centralManagerdidconnect"><font color="purple">func</font> centralManagerDidConnect()
-
-Called when device disconnects. Can be used to pass information to the user. The new transmitter class can use the protocol CGMTransmitterDelegate 
-to pass back this information to a controlling class
-
-### <a name="centralmanagerdidfailtoconnect"></a><font color="purple">func</font> centralManagerDidFailToConnect(error: Error?)
-
-Called when device fails to connect. Probably not useful, but it's there
-
-### <a name="centralmanagerdiddisconnectperipheral"></a><font color="purple">func</font> centralManagerDidDisconnectPeripheral(error: Error?)
-
-Called when device disconnects. Can be used to pass information to the user. The transmitter class can use the protocol CGMTransmitterDelegate 
-to pass back this information to a controlling class
-
-### <a name="centralManagerDidUpdateState"></a><font color="purple">func</font> centralManagerDidUpdateState(state: <font color="purple">CBManagerState</font>)
-
-Called when bluetooth state changes, ie when user switches on or off bluetooth. This function also gets called immediately  after startup of the application.<br>
-The transmitter class can use the protocol CGMTransmitterDelegate to pass back this information to a controlling class<br>
-It can be used by the controlling class to start scanning.
-
-### <a name="peripheraldidupdatenotificationstatefor"></a><font color="purple">func</font> peripheralDidUpdateNotificationStateFor(characteristic: CBCharacteristic, error: Error?)
-
-is called when BluetoothTranmsitter class function 
- peripheral(_ peripheral: CBPeripheral, didUpdateNotificationStateFor characteristic: CBCharacteristic, error: Error?) is called<br>
-For instance in the MiaoMiao transmitter class, the implementation will call start reading command.<br>
-For other types of transmitters there may be nothing to do.<br>
-
-### <a name="peripheraldidupatevaluefor"></a><font color="purple">func</font> peripheralDidUpdateValueFor(characteristic: CBCharacteristic, error: Error?)
-
-This will be the most important function, because it contains the data that needs to be processed by the specific transmitter class.
-
 ## <a name="protocolCGMTransmitter"></a>conform to protocol CGMTransmitter
-
-### <a name="address"></a>address
-
-This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
-
-### <a name="name"></a>name
-
-This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
-
-### <a name="startScanning"></a>startScanning
-
-This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
-
-### <a name="getConnectionStatus"></a>getConnectionStatus
-
-This function is already implemented in the parent class BluetoothTransmitter, there's no need to implement it.
-
-### <a name="initiatePairing"></a>initiatePairing
-
-This allows the user to initiate the pairing. Eg for Dexcom G5 and G6, the app needs to be in the foreground to do the pairing. When it's detected that the device needs pairing, a notification will be fired. This allows the user to open the app, at that moment the function initiatePairing can be called, and then a message can be sent back to the transmitter. For the moment only used for Dexcom G5 and G6
-
-For other transmitter types, this can be an empty function
-
-### <a name="reset"></a>reset
-
-Allows user to initate a reset transmitter. Only applicable for Dexcom G5 and G6
-
-For other transmitter types, this can be an empty function
 
 ## <a name="extendclassbuetoothtransmitter"></a>extend class BluetoothTransmitter
 
